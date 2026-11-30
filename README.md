@@ -20,4 +20,6 @@ Keep the shaved head, natural beard line, and actual proportions. Work from unfi
 
 The first concept, **The Listening Room**, imagines an advertising keynote in copper, midnight ink, and paper white. This is an illustration of a fictional scene, not documentation of an engagement.
 
+![The Listening Room: an AI-illustrated portrait of a speaker pausing in front of a tiered auditorium](concepts/the-listening-room.png)
+
 For the next pass, prioritize original camera files: a front-facing daylight portrait, a three-quarter view mid-laugh, and a relaxed full-length shot. Keep one stable likeness reference across scenes and change the setting, wardrobe, or light one at a time.
