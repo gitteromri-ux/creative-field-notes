@@ -20,4 +20,5 @@ get('all').onclick=()=>{filtered=false;refresh()};get('short').onclick=()=>{filt
 function showView(v){for(const b of document.querySelectorAll('[data-view]')){const on=b.dataset.view===v;get(b.dataset.view).hidden=!on;b.setAttribute('aria-pressed',on)}}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>showView(b.dataset.view));
 document.querySelectorAll('.jump').forEach(b=>b.onclick=()=>{showView('review');filtered=false;refresh();const card=get('photo-'+b.dataset.ref);card.scrollIntoView({block:'start'});card.querySelector('.frame').focus({preventScroll:true})});
+if(!location.hash) showView('speakers');
 </script></html>
