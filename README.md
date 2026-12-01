@@ -4,7 +4,7 @@
 
 Open **Select / write edits** beside a photo. While signed in as the repo owner, tick **Top 12** to shortlist it. Type your instructions in the comment box and press **Comment** to save. Untick to remove a pick. Selections and comments are public.
 
-11 numbered photos: three earlier picks and eight distinct new uploads. The two exact repeat uploads share their originals’ entries (09 and 10). All selections start unchecked; choose up to twelve as the set grows.
+21 numbered photos. The latest batch is 12–21. Choose up to twelve across the board; new photos start unchecked.
 
 | Photo | Number and suggested edit | Your review |
 | --- | --- | --- |
@@ -19,5 +19,15 @@ Open **Select / write edits** beside a photo. While signed in as the repo owner,
 | <img src="review-photos/09.jpg" width="115" alt="By the water, first frame"> | **09 · By the water, first frame**<br>Compare with 11. Keep just one of these two in the final lineup. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/9) |
 | <img src="review-photos/10.jpg" width="115" alt="Covered walkway"> | **10 · Covered walkway**<br>Keep the arch above the cap. Resist lifting the shadows so far that the midday light disappears. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/10) |
 | <img src="review-photos/11.jpg" width="115" alt="By the water, second frame"> | **11 · By the water, second frame**<br>Compare the expression with 09 before choosing. Keep the sunglasses and cap as shot. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/11) |
+| <img src="review-photos/12.jpg" width="115" alt="Conversation on the couch"> | **12 · Conversation on the couch**<br>Keep both people and the space between your hands. Trim from the wall before cutting the gesture. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/12) |
+| <img src="review-photos/13.jpg" width="115" alt="At the screen"> | **13 · At the screen**<br>Keep the raised hand and its shadow. A slightly tighter horizontal crop can lose some blank screen on the left. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/13) |
+| <img src="review-photos/14.jpg" width="115" alt="Red towel in the sun"> | **14 · Red towel in the sun**<br>The hard shadow hides your eyes. Keep this as a spare rather than trying to brighten your face. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/14) |
+| <img src="review-photos/15.jpg" width="115" alt="Listening at the microphone"> | **15 · Listening at the microphone**<br>Keep the tabletop mic, clasped hands and open book. The sideways glance is the point. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/15) |
+| <img src="review-photos/16.jpg" width="115" alt="Mid-sentence"> | **16 · Mid-sentence**<br>Try this as the lead speaking photo. Keep the vertical frame and both hands; no added stage or audience. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/16) |
+| <img src="review-photos/17.jpg" width="115" alt="Workshop with the laptop"> | **17 · Workshop with the laptop**<br>Keep enough of the boards to show the work. Crop from the outer edges rather than zooming into the laptop. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/17) |
+| <img src="review-photos/18.jpg" width="115" alt="Leather jacket in daylight"> | **18 · Leather jacket in daylight**<br>Keep the brown jacket and the reflection in the glass. Use this for contrast after a warmer candid. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/18) |
+| <img src="review-photos/19.jpg" width="115" alt="Leaning back"> | **19 · Leaning back**<br>Keep the tilt if you want the relaxed mood. Compare it with the couch conversation before choosing two seated frames. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/19) |
+| <img src="review-photos/20.jpg" width="115" alt="White hoodie"> | **20 · White hoodie**<br>Compare with 01. Pick one hoodie shot; this one has more space above your head for a tighter crop. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/20) |
+| <img src="review-photos/21.jpg" width="115" alt="Black-and-white portrait"> | **21 · Black-and-white portrait**<br>Keep as a reference for contrast. For the candid profile, favor a frame where you are doing something. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/21) |
 
 [Profile bio and original lineup](profile/Profile.md)
