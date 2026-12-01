@@ -4,7 +4,7 @@
 
 Open **Select / write edits** beside a photo. While signed in as the repo owner, tick **Top 12** to shortlist it. Type your instructions in the comment box and press **Comment** to save. Untick to remove a pick. Selections and comments are public.
 
-21 numbered photos. The latest batch is 12–21. Choose up to twelve across the board; new photos start unchecked.
+24 numbered photos. The latest batch is 22–24. Choose up to twelve across the board; new photos start unchecked.
 
 | Photo | Number and suggested edit | Your review |
 | --- | --- | --- |
@@ -29,5 +29,8 @@ Open **Select / write edits** beside a photo. While signed in as the repo owner,
 | <img src="review-photos/19.jpg" width="115" alt="Leaning back"> | **19 · Leaning back**<br>Keep the tilt if you want the relaxed mood. Compare it with the couch conversation before choosing two seated frames. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/19) |
 | <img src="review-photos/20.jpg" width="115" alt="White hoodie"> | **20 · White hoodie**<br>Compare with 01. Pick one hoodie shot; this one has more space above your head for a tighter crop. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/20) |
 | <img src="review-photos/21.jpg" width="115" alt="Black-and-white portrait"> | **21 · Black-and-white portrait**<br>Keep as a reference for contrast. For the candid profile, favor a frame where you are doing something. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/21) |
+| <img src="review-photos/22.jpg" width="115" alt="Listening from the audience"> | **22 · Listening from the audience**<br>Keep the hand against your chin and some of the room behind you. The side view catches your attention without looking posed. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/22) |
+| <img src="review-photos/23.jpg" width="115" alt="Striped shirt, low angle"> | **23 · Striped shirt, low angle**<br>Keep the ceiling lines. Compare this with the sharper candid frames before shortlisting; extra sharpening will not recover the eyes. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/23) |
+| <img src="review-photos/24.jpg" width="115" alt="Campaign strategy, live"> | **24 · Campaign strategy, live**<br>Try trimming the blank top edge. Keep the slide title, handheld mic and front row together: they show what you are doing and who is listening. | [Select / write edits](https://github.com/gitteromri-ux/creative-field-notes/issues/24) |
 
 [Profile bio and original lineup](profile/Profile.md)
