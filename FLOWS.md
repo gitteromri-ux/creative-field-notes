@@ -1,0 +1,1 @@
+Gallery checks: all numbered cards and full-size links work; notes and Top 12 picks persist in the browser; shortlist and notes download continue to work. The Best Five tab opens five editorial crops with working downloads and return links to the original board cards, on desktop and mobile.
