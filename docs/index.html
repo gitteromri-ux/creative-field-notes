@@ -1,50 +1,254 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3eb"><title>Creative Field Notes | Photo review</title>
 <style>
-*{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(18px,4vw,70px) 65px;background:#f6f3eb;color:#241e19;max-width:1700px;font:16px/1.45 system-ui,sans-serif}header{border-top:5px solid #30291f;padding-top:12px}.eyebrow,.caption span,.edit,.count{font:600 12px/1.5 monospace;letter-spacing:.07em;text-transform:uppercase}.eyebrow{display:flex;justify-content:space-between;color:#694733}h1{font:normal clamp(48px,8vw,108px)/.97 Georgia,serif;letter-spacing:-.065em;margin:28px 0 15px}header p{max-width:640px;margin:0 0 26px}.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-block:1px solid #a69b89;padding:12px 0;margin-bottom:25px}button{background:transparent;color:inherit;border:1px solid #8a8073;padding:9px 13px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#30291f;color:white}.count{margin-left:auto}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 22px}.frame{background:#24221f;display:block}.frame img{display:block;width:100%;height:clamp(240px,25vw,365px);object-fit:contain}article{min-width:0;border-bottom:1px solid #aca293;padding-bottom:18px}.caption{display:flex;gap:10px;align-items:baseline;margin:12px 0 6px}.caption span{color:#88442c}.caption h2{margin:0;font:normal 26px/1.13 Georgia,serif}.pick{display:block;margin:12px 0 8px;cursor:pointer}.pick input{width:18px;height:18px;vertical-align:middle;accent-color:#773c26}.edit{display:block}textarea{display:block;resize:vertical;width:100%;background:#fffcf6;color:inherit;border:1px solid #aa9d8b;padding:9px;font:15px/1.4 system-ui;margin-top:5px}article p{font-size:14px;color:#51483f;margin:6px 0}#msg{color:#793d26}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9a4f30;outline-offset:2px}[hidden]{display:none!important}@media(max-width:600px){.count{width:100%;margin-left:0}.frame img{height:310px}}
+*{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(18px,4vw,70px) 65px;background:#f6f3eb;color:#241e19;max-width:1700px;font:16px/1.45 system-ui,sans-serif}header{border-top:5px solid #30291f;padding-top:12px}.eyebrow,.caption span,.edit,.count{font:600 12px/1.5 monospace;letter-spacing:.07em;text-transform:uppercase}.eyebrow{display:flex;justify-content:space-between;color:#694733}h1{font:normal clamp(48px,8vw,108px)/.97 Georgia,serif;letter-spacing:-.065em;margin:28px 0 15px}header p{max-width:640px;margin:0 0 26px}.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-block:1px solid #a69b89;padding:12px 0;margin-bottom:25px}button{background:transparent;color:inherit;border:1px solid #8a8073;padding:9px 13px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#30291f;color:white}.count{margin-left:auto}main,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 22px}.frame{background:#24221f;display:block}.frame img{display:block;width:100%;height:clamp(240px,25vw,365px);object-fit:contain}article{min-width:0;border-bottom:1px solid #aca293;padding-bottom:18px}.caption{display:flex;gap:10px;align-items:baseline;margin:12px 0 6px}.caption span{color:#88442c}.caption h2{margin:0;font:normal 26px/1.13 Georgia,serif}.pick{display:block;margin:12px 0 8px;cursor:pointer}.pick input{width:18px;height:18px;vertical-align:middle;accent-color:#773c26}.edit{display:block}textarea{display:block;resize:vertical;width:100%;background:#fffcf6;color:inherit;border:1px solid #aa9d8b;padding:9px;font:15px/1.4 system-ui;margin-top:5px}article p{font-size:14px;color:#51483f;margin:6px 0}.orig-link{color:#793d26;text-decoration:underline;font-weight:600}#msg{color:#793d26}.stage-section{margin-bottom:48px;padding-bottom:16px}.section-head{margin-bottom:18px}.section-head h2{font:normal clamp(34px,5vw,60px)/.97 Georgia,serif;letter-spacing:-.05em;margin:10px 0 0}.contact-head{border-top:5px solid #30291f;padding-top:16px;margin-bottom:24px}.stage-empty{color:#51483f;font-size:15px}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9a4f30;outline-offset:2px}[hidden]{display:none!important}@media(max-width:600px){.count{width:100%;margin-left:0}.frame img{height:310px}}
 </style>
-<style>.tabs{display:flex;gap:22px;border-bottom:1px solid #a69b89;padding-bottom:10px;margin-bottom:16px}.tabs a{font:600 15px/1.5 system-ui;color:#553b2c;text-decoration:none}.tabs a[aria-current]{color:#241e19;border-bottom:2px solid currentColor}.tabs a:hover{text-decoration:underline}article:target{outline:2px solid #88442c;outline-offset:4px}</style>
-<style>.tabs{gap:6px;flex-wrap:wrap}.tabs button{border:0;font:600 14px/1.5 system-ui}.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 22px}.plates figure{margin:0}.plates figure:first-child{grid-column:1/-1}.plates img{width:100%;height:clamp(300px,38vw,600px);display:block;object-fit:contain;background:#272421}.plates h2{font:normal 26px/1.12 Georgia,serif;margin:4px 0}.plates small{font:12px monospace;letter-spacing:.08em}.plates figcaption{padding:10px 0}.plates a,.jump,section header a{color:inherit}.jump{border:0;padding:4px;text-decoration:underline}.tabs button:focus-visible{outline:2px solid #88442c}@media(max-width:620px){.plates{grid-template-columns:1fr}.plates img{height:auto}.tabs button{padding:9px 7px}}</style>
-<style>#stage .plates img{height:auto;aspect-ratio:16/9;object-fit:contain}#stage figcaption p{max-width:65ch;color:#554b40;line-height:1.55}</style>
-<style>#stage .leadphoto{margin:0 auto 30px;max-width:1060px}#stage .leadphoto img{display:block;width:100%;height:auto}#stage .leadphoto figcaption{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:12px}#stage .leadphoto a{color:inherit}</style>
-<nav class="tabs" aria-label="Gallery sections"><button data-view="stage" aria-pressed="false">Campaign talk</button><button data-view="speakers" aria-pressed="false">Speaking photos</button><button data-view="review" aria-pressed="true">Photo review</button><button data-view="best" aria-pressed="false">Best Five</button></nav>
-<section id="review">
-<header><div class="eyebrow"><span>Creative Field Notes</span><span>Contact sheet / 24</span></div><h1>Photo review.</h1><p>Choose your twelve. Leave a note under any frame, or tap the photo to see it full size. Picks and notes stay in this browser; download a copy to share them.</p></header>
-<nav class="bar" aria-label="Review tools"><button id="all" aria-pressed="true">All photos</button><button id="short" aria-pressed="false">Shortlist</button><button id="download">Download notes</button><span class="count" aria-live="polite"></span></nav><div id="msg" role="status"></div><p id="empty" hidden>No picks yet. Open All photos and tick Top 12 under a frame.</p><main><article id="photo-01" data-n="01"><a class="frame" href="photos/01.png" aria-label="View full photo 01: Window"><img src="photos/01.png" alt="Window"></a><div class="caption"><span>01</span><h2>Window</h2></div><p>Keep the window light. Try a tighter crop only if both eyes stay clear.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 01" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-02" data-n="02"><a class="frame" href="photos/02.png" aria-label="View full photo 02: Workshop"><img src="photos/02.png" alt="Workshop"></a><div class="caption"><span>02</span><h2>Workshop</h2></div><p>Keep the notes in your hand and enough of the board to show what you are doing.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 02" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-03" data-n="03"><a class="frame" href="photos/03.png" aria-label="View full photo 03: Couch"><img src="photos/03.png" alt="Couch"></a><div class="caption"><span>03</span><h2>Couch</h2></div><p>Keep the dog looking toward you. If you have a wider original, include more of your face.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 03" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-04" data-n="04"><a class="frame" href="photos/04.jpg" aria-label="View full photo 04: Lunch with friends"><img src="photos/04.jpg" alt="Lunch with friends"></a><div class="caption"><span>04</span><h2>Lunch with friends</h2></div><p>Remove the black phone borders. Keep the table in frame; this works better as a social photo than an opener.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 04" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-05" data-n="05"><a class="frame" href="photos/05.jpg" aria-label="View full photo 05: Dinner table"><img src="photos/05.jpg" alt="Dinner table"></a><div class="caption"><span>05</span><h2>Dinner table</h2></div><p>Keep the length of the table and your seat on the right. Use this original rather than the old screenshot.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 05" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-06" data-n="06"><a class="frame" href="photos/06.jpg" aria-label="View full photo 06: The room"><img src="photos/06.jpg" alt="The room"></a><div class="caption"><span>06</span><h2>The room</h2></div><p>Use this as a setting reference. The room reads clearly, but the speaker is too small for a lead photo.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 06" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-07" data-n="07"><a class="frame" href="photos/07.jpg" aria-label="View full photo 07: Cinema, red hoodie"><img src="photos/07.jpg" alt="Cinema, red hoodie"></a><div class="caption"><span>07</span><h2>Cinema, red hoodie</h2></div><p>Keep the red hoodie against the dark seats. Leave the low light alone rather than smoothing your face.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 07" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-08" data-n="08"><a class="frame" href="photos/08.jpg" aria-label="View full photo 08: Evening lights"><img src="photos/08.jpg" alt="Evening lights"></a><div class="caption"><span>08</span><h2>Evening lights</h2></div><p>Keep the warm lamps. This is a narrow public crop; skip it if it feels cramped beside the other shots.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 08" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-09" data-n="09"><a class="frame" href="photos/09.jpg" aria-label="View full photo 09: By the water, first frame"><img src="photos/09.jpg" alt="By the water, first frame"></a><div class="caption"><span>09</span><h2>By the water, first frame</h2></div><p>Compare with 11. Keep just one of these two in the final lineup.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 09" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-10" data-n="10"><a class="frame" href="photos/10.jpg" aria-label="View full photo 10: Covered walkway"><img src="photos/10.jpg" alt="Covered walkway"></a><div class="caption"><span>10</span><h2>Covered walkway</h2></div><p>Keep the arch above the cap. Resist lifting the shadows so far that the midday light disappears.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 10" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-11" data-n="11"><a class="frame" href="photos/11.jpg" aria-label="View full photo 11: By the water, second frame"><img src="photos/11.jpg" alt="By the water, second frame"></a><div class="caption"><span>11</span><h2>By the water, second frame</h2></div><p>Compare the expression with 09 before choosing. Keep the sunglasses and cap as shot.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 11" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-12" data-n="12"><a class="frame" href="photos/12.jpg" aria-label="View full photo 12: Conversation on the couch"><img src="photos/12.jpg" alt="Conversation on the couch"></a><div class="caption"><span>12</span><h2>Conversation on the couch</h2></div><p>Keep both people and the space between your hands. Trim from the wall before cutting the gesture.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 12" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-13" data-n="13"><a class="frame" href="photos/13.jpg" aria-label="View full photo 13: At the screen"><img src="photos/13.jpg" alt="At the screen"></a><div class="caption"><span>13</span><h2>At the screen</h2></div><p>Keep the raised hand and its shadow. A slightly tighter horizontal crop can lose some blank screen on the left.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 13" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-14" data-n="14"><a class="frame" href="photos/14.jpg" aria-label="View full photo 14: Red towel in the sun"><img src="photos/14.jpg" alt="Red towel in the sun"></a><div class="caption"><span>14</span><h2>Red towel in the sun</h2></div><p>The hard shadow hides your eyes. Keep this as a spare rather than trying to brighten your face.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 14" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-15" data-n="15"><a class="frame" href="photos/15.jpg" aria-label="View full photo 15: Listening at the microphone"><img src="photos/15.jpg" alt="Listening at the microphone"></a><div class="caption"><span>15</span><h2>Listening at the microphone</h2></div><p>Keep the tabletop mic, clasped hands and open book. The sideways glance is the point.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 15" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-16" data-n="16"><a class="frame" href="photos/16.jpg" aria-label="View full photo 16: Mid-sentence"><img src="photos/16.jpg" alt="Mid-sentence"></a><div class="caption"><span>16</span><h2>Mid-sentence</h2></div><p>Try this as the lead speaking photo. Keep the vertical frame and both hands; no added stage or audience.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 16" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-17" data-n="17"><a class="frame" href="photos/17.jpg" aria-label="View full photo 17: Workshop with the laptop"><img src="photos/17.jpg" alt="Workshop with the laptop"></a><div class="caption"><span>17</span><h2>Workshop with the laptop</h2></div><p>Keep enough of the boards to show the work. Crop from the outer edges rather than zooming into the laptop.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 17" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-18" data-n="18"><a class="frame" href="photos/18.jpg" aria-label="View full photo 18: Leather jacket in daylight"><img src="photos/18.jpg" alt="Leather jacket in daylight"></a><div class="caption"><span>18</span><h2>Leather jacket in daylight</h2></div><p>Keep the brown jacket and the reflection in the glass. Use this for contrast after a warmer candid.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 18" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-19" data-n="19"><a class="frame" href="photos/19.jpg" aria-label="View full photo 19: Leaning back"><img src="photos/19.jpg" alt="Leaning back"></a><div class="caption"><span>19</span><h2>Leaning back</h2></div><p>Keep the tilt if you want the relaxed mood. Compare it with the couch conversation before choosing two seated frames.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 19" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-20" data-n="20"><a class="frame" href="photos/20.jpg" aria-label="View full photo 20: White hoodie"><img src="photos/20.jpg" alt="White hoodie"></a><div class="caption"><span>20</span><h2>White hoodie</h2></div><p>Compare with 01. Pick one hoodie shot; this one has more space above your head for a tighter crop.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 20" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-21" data-n="21"><a class="frame" href="photos/21.jpg" aria-label="View full photo 21: Black-and-white portrait"><img src="photos/21.jpg" alt="Black-and-white portrait"></a><div class="caption"><span>21</span><h2>Black-and-white portrait</h2></div><p>Keep as a reference for contrast. For the candid profile, favor a frame where you are doing something.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 21" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-22" data-n="22"><a class="frame" href="photos/22.jpg" aria-label="View full photo 22: Listening from the audience"><img src="photos/22.jpg" alt="Listening from the audience"></a><div class="caption"><span>22</span><h2>Listening from the audience</h2></div><p>Keep the hand against your chin and some of the room behind you. The side view catches your attention without looking posed.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 22" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-23" data-n="23"><a class="frame" href="photos/23.jpg" aria-label="View full photo 23: Striped shirt, low angle"><img src="photos/23.jpg" alt="Striped shirt, low angle"></a><div class="caption"><span>23</span><h2>Striped shirt, low angle</h2></div><p>Keep the ceiling lines. Compare this with the sharper candid frames before shortlisting; extra sharpening will not recover the eyes.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 23" placeholder="What would you change?" rows="2"></textarea></label></article>
-<article id="photo-24" data-n="24"><a class="frame" href="photos/24.jpg" aria-label="View full photo 24: Campaign strategy, live"><img src="photos/24.jpg" alt="Campaign strategy, live"></a><div class="caption"><span>24</span><h2>Campaign strategy, live</h2></div><p>Try trimming the blank top edge. Keep the slide title, handheld mic and front row together: they show what you are doing and who is listening.</p><label class="pick"><input type="checkbox"> Top 12</label><label class="edit">Edit notes<textarea aria-label="Edit notes for 24" placeholder="What would you change?" rows="2"></textarea></label></article></main>
-</section><section id="best" hidden><header><div class="eyebrow">Creative Field Notes / Selected edits</div><h1>Natural power.</h1><p>Five finished profile photographs, from the first gesture to dinner with friends.</p><p><a download href="five/natural-power-five.zip">Download all five photos</a></p></header><div class="plates"><figure><img loading="lazy" src="five/photos/13-finished.jpg" alt="At the screen"><figcaption><small>FRAME 13</small><h2>At the screen</h2><a href="five/photos/13-finished.jpg" download>Download photo</a> · <button class="jump" data-ref="13">Review original #13</button></figcaption></figure><figure><img loading="lazy" src="five/photos/12-finished.jpg" alt="Across the coffee table"><figcaption><small>FRAME 12</small><h2>Across the coffee table</h2><a href="five/photos/12-finished.jpg" download>Download photo</a> · <button class="jump" data-ref="12">Review original #12</button></figcaption></figure><figure><img loading="lazy" src="five/photos/18-finished.jpg" alt="Outside, in leather"><figcaption><small>FRAME 18</small><h2>Outside, in leather</h2><a href="five/photos/18-finished.jpg" download>Download photo</a> · <button class="jump" data-ref="18">Review original #18</button></figcaption></figure><figure><img loading="lazy" src="five/photos/15-finished.jpg" alt="At the table mic"><figcaption><small>FRAME 15</small><h2>At the table mic</h2><a href="five/photos/15-finished.jpg" download>Download photo</a> · <button class="jump" data-ref="15">Review original #15</button></figcaption></figure><figure><img loading="lazy" src="five/photos/05-finished.jpg" alt="Dinner with friends"><figcaption><small>FRAME 05</small><h2>Dinner with friends</h2><a href="five/photos/05-finished.jpg" download>Download photo</a> · <button class="jump" data-ref="05">Review original #05</button></figcaption></figure></div></section><section id="speakers" hidden><header><div class="eyebrow">Creative Field Notes / Selected edits</div><h1>Speaking.</h1><p>Five moments from the original photographs.</p><p><a download href="speaking/speaking-five.zip">Download all five photos</a></p></header><div class="plates"><figure><img loading="lazy" src="speaking/24.jpg" alt="Campaign strategy"><figcaption><small>FRAME 24</small><h2>Campaign strategy</h2><a href="speaking/24.jpg" download>Download photo</a> · <button class="jump" data-ref="24">Review original #24</button></figcaption></figure><figure><img loading="lazy" src="speaking/16.jpg" alt="Mid-sentence"><figcaption><small>FRAME 16</small><h2>Mid-sentence</h2><a href="speaking/16.jpg" download>Download photo</a> · <button class="jump" data-ref="16">Review original #16</button></figcaption></figure><figure><img loading="lazy" src="speaking/13.jpg" alt="At the screen"><figcaption><small>FRAME 13</small><h2>At the screen</h2><a href="speaking/13.jpg" download>Download photo</a> · <button class="jump" data-ref="13">Review original #13</button></figcaption></figure><figure><img loading="lazy" src="speaking/02.jpg" alt="Workshop notes"><figcaption><small>FRAME 02</small><h2>Workshop notes</h2><a href="speaking/02.jpg" download>Download photo</a> · <button class="jump" data-ref="02">Review original #02</button></figcaption></figure><figure><img loading="lazy" src="speaking/12.jpg" alt="Across the table"><figcaption><small>FRAME 12</small><h2>Across the table</h2><a href="speaking/12.jpg" download>Download photo</a> · <button class="jump" data-ref="12">Review original #12</button></figcaption></figure></div></section>
-<section id="stage" hidden><header><div class="eyebrow">Creative Field Notes / Frame 24</div><h1>Campaign strategy.</h1></header><figure class="leadphoto"><img fetchpriority="high" src="speaking/campaign-talk.jpg" alt="Omri holding a microphone beside a campaign strategy slide, with presentation boards and audience members in the foreground." width="912" height="684"><figcaption><a download href="speaking/campaign-talk.jpg">Save this photo</a><a href="photos/24.jpg">View uncropped frame</a><button class="jump" data-ref="24">Review #24</button></figcaption></figure></section>
+<body>
+<header><div class="eyebrow"><span>Creative Field Notes</span><span>Contact sheet / 33</span></div><h1>Photo review.</h1><p>Choose your twelve. Revised frames show the new version with a link to the original and your previous note. Leave a note under any frame, or tap the photo to see it full size. Picks and notes stay in this browser; download a copy to share them. (<a class="orig-link" href="notes-2026-12-31.txt" target="_blank" rel="noopener">Previous notes archive</a>)</p></header>
+<nav class="bar" aria-label="Review tools"><button id="all" aria-pressed="true">All photos</button><button id="short" aria-pressed="false">Shortlist</button><button id="download">Download notes</button><span class="count" aria-live="polite"></span></nav><div id="msg" role="status"></div><p id="empty" hidden>No picks yet. Open All photos and tick Top 12 under a frame.</p>
+<section id="stage-section" class="stage-section">
+<div class="section-head"><div class="eyebrow"><span>Stage</span><span>9 frames</span></div><h2>Stage.</h2></div>
+<div class="grid"><article id="photo-S01" data-n="S01">
+<a class="frame" href="stage/elevate2024-01.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/elevate2024-01.jpg?v=1798739353851" alt="elevate2024 01" loading="lazy"></a>
+<div class="caption"><span>S01</span><h2>elevate2024 01</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S02" data-n="S02">
+<a class="frame" href="stage/kitchen-01.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/kitchen-01.jpg?v=1798739353851" alt="kitchen 01" loading="lazy"></a>
+<div class="caption"><span>S02</span><h2>kitchen 01</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S03" data-n="S03">
+<a class="frame" href="stage/lounge-01.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/lounge-01.jpg?v=1798739353851" alt="lounge 01" loading="lazy"></a>
+<div class="caption"><span>S03</span><h2>lounge 01</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S04" data-n="S04">
+<a class="frame" href="stage/melies-01.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/melies-01.jpg?v=1798739353851" alt="melies 01" loading="lazy"></a>
+<div class="caption"><span>S04</span><h2>melies 01</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S05" data-n="S05">
+<a class="frame" href="stage/monday-01.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/monday-01.jpg?v=1798739353851" alt="monday 01" loading="lazy"></a>
+<div class="caption"><span>S05</span><h2>monday 01</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S06" data-n="S06">
+<a class="frame" href="stage/monday-02.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/monday-02.jpg?v=1798739353851" alt="monday 02" loading="lazy"></a>
+<div class="caption"><span>S06</span><h2>monday 02</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S07" data-n="S07">
+<a class="frame" href="stage/monday-03.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/monday-03.jpg?v=1798739353851" alt="monday 03" loading="lazy"></a>
+<div class="caption"><span>S07</span><h2>monday 03</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S08" data-n="S08">
+<a class="frame" href="stage/monday-04.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/monday-04.jpg?v=1798739353851" alt="monday 04" loading="lazy"></a>
+<div class="caption"><span>S08</span><h2>monday 04</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-S09" data-n="S09">
+<a class="frame" href="stage/monday-05.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="stage/monday-05.jpg?v=1798739353851" alt="monday 05" loading="lazy"></a>
+<div class="caption"><span>S09</span><h2>monday 05</h2></div>
+<p class="prev-note">Stage · audited</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article></div>
+</section>
+<div class="section-head contact-head"><div class="eyebrow"><span>Gallery</span><span>24 frames · 14 revised</span></div><h2>Contact sheet.</h2></div>
+<main>
+<article id="photo-01" data-n="01">
+<a class="frame" href="photos/01.png?v=1798739353851" target="_blank" rel="noopener"><img src="photos/01.png?v=1798739353851" alt="Window" loading="lazy"></a>
+<div class="caption"><span>01</span><h2>Window</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-02" data-n="02">
+<a class="frame" href="photos/02-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/02-v2.jpg?v=1798739353851" alt="Workshop" loading="lazy"></a>
+<div class="caption"><span>02</span><h2>Workshop</h2></div>
+<p class="prev-note">Prev note: “Show audience also” · <a class="orig-link" href="photos/02.png" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-03" data-n="03">
+<a class="frame" href="photos/03.png?v=1798739353851" target="_blank" rel="noopener"><img src="photos/03.png?v=1798739353851" alt="Couch" loading="lazy"></a>
+<div class="caption"><span>03</span><h2>Couch</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-04" data-n="04">
+<a class="frame" href="photos/04.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/04.jpg?v=1798739353851" alt="Lunch with friends" loading="lazy"></a>
+<div class="caption"><span>04</span><h2>Lunch with friends</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-05" data-n="05">
+<a class="frame" href="photos/05.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/05.jpg?v=1798739353851" alt="Dinner table" loading="lazy"></a>
+<div class="caption"><span>05</span><h2>Dinner table</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-06" data-n="06">
+<a class="frame" href="photos/06-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/06-v2.jpg?v=1798739353851" alt="The room" loading="lazy"></a>
+<div class="caption"><span>06</span><h2>The room</h2></div>
+<p class="prev-note">Prev note: “Me speaking here” · <a class="orig-link" href="photos/06.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-07" data-n="07">
+<a class="frame" href="photos/07.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/07.jpg?v=1798739353851" alt="Cinema, red hoodie" loading="lazy"></a>
+<div class="caption"><span>07</span><h2>Cinema, red hoodie</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-08" data-n="08">
+<a class="frame" href="photos/08.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/08.jpg?v=1798739353851" alt="Evening lights" loading="lazy"></a>
+<div class="caption"><span>08</span><h2>Evening lights</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-09" data-n="09">
+<a class="frame" href="photos/09.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/09.jpg?v=1798739353851" alt="By the water, first frame" loading="lazy"></a>
+<div class="caption"><span>09</span><h2>By the water, first frame</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-10" data-n="10">
+<a class="frame" href="photos/10.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/10.jpg?v=1798739353851" alt="Covered walkway" loading="lazy"></a>
+<div class="caption"><span>10</span><h2>Covered walkway</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-11" data-n="11">
+<a class="frame" href="photos/11-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/11-v2.jpg?v=1798739353851" alt="By the water, second frame" loading="lazy"></a>
+<div class="caption"><span>11</span><h2>By the water, second frame</h2></div>
+<p class="prev-note">Prev note: “Show more body. Shirtless.” · <a class="orig-link" href="photos/11.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-12" data-n="12">
+<a class="frame" href="photos/12-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/12-v2.jpg?v=1798739353851" alt="Conversation on the couch" loading="lazy"></a>
+<div class="caption"><span>12</span><h2>Conversation on the couch</h2></div>
+<p class="prev-note">Prev note: “Only replace my face with my face from other image” · <a class="orig-link" href="photos/12.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-13" data-n="13">
+<a class="frame" href="photos/13-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/13-v2.jpg?v=1798739353851" alt="At the screen" loading="lazy"></a>
+<div class="caption"><span>13</span><h2>At the screen</h2></div>
+<p class="prev-note">Prev note: “Better facial pose on stage presenting to 100 ppl in a large enterprise office” · <a class="orig-link" href="photos/13.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-14" data-n="14">
+<a class="frame" href="photos/14-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/14-v2.jpg?v=1798739353851" alt="Red towel in the sun" loading="lazy"></a>
+<div class="caption"><span>14</span><h2>Red towel in the sun</h2></div>
+<p class="prev-note">Prev note: “Remove the wierd towel. Replace to my face from best image naturally” · <a class="orig-link" href="photos/14.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-15" data-n="15">
+<a class="frame" href="photos/15-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/15-v2.jpg?v=1798739353851" alt="Listening at the microphone" loading="lazy"></a>
+<div class="caption"><span>15</span><h2>Listening at the microphone</h2></div>
+<p class="prev-note">Prev note: “Zoom out a bit and show a realistic board room of executives in large agency office with ppl looking to me sitting down. Natural” · <a class="orig-link" href="photos/15.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-16" data-n="16">
+<a class="frame" href="photos/16-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/16-v2.jpg?v=1798739353851" alt="Mid-sentence" loading="lazy"></a>
+<div class="caption"><span>16</span><h2>Mid-sentence</h2></div>
+<p class="prev-note">Prev note: “Change expression. My mouth looks wierd. My face, better natural pose, cool vibe” · <a class="orig-link" href="photos/16.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-17" data-n="17">
+<a class="frame" href="photos/17-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/17-v2.jpg?v=1798739353851" alt="Workshop with the laptop" loading="lazy"></a>
+<div class="caption"><span>17</span><h2>Workshop with the laptop</h2></div>
+<p class="prev-note">Prev note: “Dont change anything other then the man in image. Everything else identical. Put me in same pose, same shirt hes wearing and jeans, no tattoos, taller then him” · <a class="orig-link" href="photos/17.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-18" data-n="18">
+<a class="frame" href="photos/18-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/18-v2.jpg?v=1798739353851" alt="Leather jacket in daylight" loading="lazy"></a>
+<div class="caption"><span>18</span><h2>Leather jacket in daylight</h2></div>
+<p class="prev-note">Prev note: “Change background to super premium techno party in the desert with good looking ppl around me naturally” · <a class="orig-link" href="photos/18.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-19" data-n="19">
+<a class="frame" href="photos/19-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/19-v2.jpg?v=1798739353851" alt="Leaning back" loading="lazy"></a>
+<div class="caption"><span>19</span><h2>Leaning back</h2></div>
+<p class="prev-note">Prev note: “Replace face with me from other image. Body needs to be longer” · <a class="orig-link" href="photos/19.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-20" data-n="20">
+<a class="frame" href="photos/20.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/20.jpg?v=1798739353851" alt="White hoodie" loading="lazy"></a>
+<div class="caption"><span>20</span><h2>White hoodie</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-21" data-n="21">
+<a class="frame" href="photos/21.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/21.jpg?v=1798739353851" alt="Black-and-white portrait" loading="lazy"></a>
+<div class="caption"><span>21</span><h2>Black-and-white portrait</h2></div>
+<p class="prev-note">Original frame</p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-22" data-n="22">
+<a class="frame" href="photos/22-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/22-v2.jpg?v=1798739353851" alt="Listening from the audience" loading="lazy"></a>
+<div class="caption"><span>22</span><h2>Listening from the audience</h2></div>
+<p class="prev-note">Prev note: “Replace face with the face from image 23” · <a class="orig-link" href="photos/22.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-23" data-n="23">
+<a class="frame" href="photos/23-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/23-v2.jpg?v=1798739353851" alt="Striped shirt, low angle" loading="lazy"></a>
+<div class="caption"><span>23</span><h2>Striped shirt, low angle</h2></div>
+<p class="prev-note">Prev note: “Slightly better lips smile natural. Very subtle.” · <a class="orig-link" href="photos/23.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+<article id="photo-24" data-n="24">
+<a class="frame" href="photos/24-v2.jpg?v=1798739353851" target="_blank" rel="noopener"><img src="photos/24-v2.jpg?v=1798739353851" alt="Campaign strategy, live" loading="lazy"></a>
+<div class="caption"><span>24</span><h2>Campaign strategy, live</h2></div>
+<p class="prev-note">Prev note: “Replace to my better face” · <a class="orig-link" href="photos/24.jpg" target="_blank" rel="noopener">original</a></p>
+<label class="pick"><input type="checkbox"> Top 12</label>
+<label class="edit">Edit notes<textarea rows="3" placeholder="Leave a note for this frame…"></textarea></label>
+</article>
+</main>
 <script>
-const cards=[...document.querySelectorAll('article')], key='creative-field-notes-review-v1', get=id=>document.getElementById(id);let state={},filtered=false;
+const cards=[...document.querySelectorAll('article')], key='creative-field-notes-review-v2', get=id=>document.getElementById(id);let state={},filtered=false;
 try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{get('msg').textContent='Browser saving is unavailable. Download your notes before leaving.'}}
 function count(){return cards.filter(c=>state[c.dataset.n]?.pick).length}
 function refresh(){document.querySelector('.count').textContent=count()+' / 12 selected';cards.forEach(c=>c.hidden=filtered&&!state[c.dataset.n]?.pick);get('empty').hidden=!filtered||count()>0;get('all').setAttribute('aria-pressed',!filtered);get('short').setAttribute('aria-pressed',filtered)}
 cards.forEach(c=>{const n=c.dataset.n,v=state[n]??={},box=c.querySelector('input'),note=c.querySelector('textarea');box.checked=!!v.pick;note.value=v.note||'';box.onchange=()=>{get('msg').textContent='';if(box.checked&&count()>=12){box.checked=false;get('msg').textContent='Twelve selected. Uncheck one before adding another.';return}v.pick=box.checked;save();refresh()};note.oninput=()=>{v.note=note.value;save()}});
-get('all').onclick=()=>{filtered=false;refresh()};get('short').onclick=()=>{filtered=true;refresh()};get('download').onclick=()=>{const txt=cards.map(c=>{const n=c.dataset.n;return `${state[n]?.pick?'[x]':'[ ]'} ${n} ${c.querySelector('h2').textContent}\n${state[n]?.note||''}`}).join('\n\n');const url=URL.createObjectURL(new Blob([txt],{type:'text/plain;charset=utf-8'}));let a=document.createElement('a');a.href=url;a.download='photo-review-notes.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};refresh()
-function showView(v){for(const b of document.querySelectorAll('[data-view]')){const on=b.dataset.view===v;get(b.dataset.view).hidden=!on;b.setAttribute('aria-pressed',on)}}
-document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>showView(b.dataset.view));
-document.querySelectorAll('.jump').forEach(b=>b.onclick=()=>{showView('review');filtered=false;refresh();const card=get('photo-'+b.dataset.ref);card.scrollIntoView({block:'start'});card.querySelector('.frame').focus({preventScroll:true})});
-if(!location.hash) showView('stage');
-</script></html>
+get('all').onclick=()=>{filtered=false;refresh()};get('short').onclick=()=>{filtered=true;refresh()};get('download').onclick=()=>{const txt=cards.map(c=>{const n=c.dataset.n;return (state[n]?.pick?'[x]':'[ ]')+' '+n+' '+c.querySelector('h2').textContent+'\n'+(state[n]?.note||'')}).join('\n\n');const url=URL.createObjectURL(new Blob([txt],{type:'text/plain;charset=utf-8'}));let a=document.createElement('a');a.href=url;a.download='photo-review-notes.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};refresh();
+</script>
+</body></html>
