@@ -306,4 +306,8 @@ get('download').onclick=()=>{
 };
 refresh();
 </script>
+<script>
+document.querySelectorAll('article').forEach(a=>{const img=a.querySelector('img');const ch=a.querySelector('.checks');if(!img||!ch)return;const src=(img.getAttribute('src')||'').split('?')[0];const name='omri-'+(a.dataset.n||src.split('/').pop().split('.')[0])+'.'+src.split('.').pop();const l=document.createElement('a');l.href=src;l.download=name;l.className='dl-btn';l.textContent='⬇ Download full size';ch.appendChild(l);});
+</script>
+<style>.dl-btn{display:inline-block;margin-top:6px;padding:8px 14px;border-radius:8px;background:#111;color:#fff !important;text-decoration:none;font-weight:600;font-size:14px}</style>
 </body></html>
