@@ -25,10 +25,10 @@ const grid=document.getElementById('grid');
 ITEMS.forEach(it=>{
   const art=document.createElement('article');
   art.dataset.n=it.n;
-  art.innerHTML='<a href="img/'+it.file+'?v=final8" target="_blank"><img loading="lazy" src="img/'+it.file+'?v=final8" width="'+it.w+'" height="'+it.h+'" alt="'+it.alt+'"></a>'
+  art.innerHTML='<a href="img/'+it.file+'?v=final9" target="_blank"><img loading="lazy" src="img/'+it.file+'?v=final9" width="'+it.w+'" height="'+it.h+'" alt="'+it.alt+'"></a>'
     +'<div class="cap"><b>'+it.label+'</b></div>'
     +'<div class="btns"><label class="ok"><input type="checkbox" class="a"> ✅ Approve</label><label class="no"><input type="checkbox" class="r"> ❌ Reject</label>'
-    +'<a class="dl" href="img/'+it.file+'?v=final8" download="omri-'+it.file+'">⬇ Download</a></div>'
+    +'<a class="dl" href="img/'+it.file+'?v=final9" download="omri-'+it.file+'">⬇ Download</a></div>'
     +'<textarea placeholder="Note (optional)"></textarea>';
   grid.appendChild(art);
 });
